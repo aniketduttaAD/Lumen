@@ -1,0 +1,66 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+.Spotlight-V100
+.Trashes
+
+# Xcode / build
+build/
+DerivedData/
+dist/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.swiftpm/
+Packages/
+Package.resolved
+.build/
+
+# IDEs / agents
+.cursor/
+.claude/
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# Signed / packaged artifacts
+*.dmg
+*.pkg
+*.zip
+!docs/**/*.zip
+
+# Local media (personal wallpapers / samples — not source)
+wallpapers/
+*.mov
+*.mp4
+*.m4v
+!VideoLock/**/*
+
+# Secrets / local env
+.env
+.env.*
+*.pem
+*.p12
+*.cer
+*.cert
+*.key
+AuthKey_*.p8
+
+# Logs / crash
+*.log
+*.crash

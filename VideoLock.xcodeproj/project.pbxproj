@@ -1,0 +1,377 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB0000000000000000000001 /* VideoLockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000001 /* VideoLockApp.swift */; };
+		BB0000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000002 /* ContentView.swift */; };
+		BB0000000000000000000003 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000003 /* AppModel.swift */; };
+		BB0000000000000000000004 /* DropZoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000004 /* DropZoneView.swift */; };
+		BB0000000000000000000005 /* PreviewPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000005 /* PreviewPlayerView.swift */; };
+		BB0000000000000000000006 /* StatusBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000006 /* StatusBanner.swift */; };
+		BB0000000000000000000007 /* VideoInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000007 /* VideoInfo.swift */; };
+		BB0000000000000000000008 /* VideoLockError.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000008 /* VideoLockError.swift */; };
+		BB0000000000000000000009 /* VideoLockIDs.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000009 /* VideoLockIDs.swift */; };
+		BB0000000000000000000010 /* TemporalGroupDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000010 /* TemporalGroupDetector.swift */; };
+		BB0000000000000000000011 /* VideoInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000011 /* VideoInspector.swift */; };
+		BB0000000000000000000012 /* ThumbnailGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000012 /* ThumbnailGenerator.swift */; };
+		BB0000000000000000000013 /* BackupStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000013 /* BackupStore.swift */; };
+		BB0000000000000000000014 /* WallpaperAgentReloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000014 /* WallpaperAgentReloader.swift */; };
+		BB0000000000000000000015 /* TemporalHEVCEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000015 /* TemporalHEVCEncoder.swift */; };
+		BB0000000000000000000016 /* AerialCatalogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000016 /* AerialCatalogService.swift */; };
+		BB0000000000000000000017 /* WallpaperIndexService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000017 /* WallpaperIndexService.swift */; };
+		BB0000000000000000000018 /* WallpaperPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000018 /* WallpaperPipeline.swift */; };
+		BB0000000000000000000019 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000019 /* Assets.xcassets */; };
+		BB0000000000000000000023 /* WallpaperTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000023 /* WallpaperTarget.swift */; };
+		BB0000000000000000000024 /* AtomicFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000024 /* AtomicFile.swift */; };
+		BB0000000000000000000026 /* MovieFastStart.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000026 /* MovieFastStart.swift */; };
+		BB0000000000000000000027 /* LoginRepairService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000027 /* LoginRepairService.swift */; };
+		BB0000000000000000000028 /* DesktopWallpaperPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0000000000000000000028 /* DesktopWallpaperPlayer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FF0000000000000000000001 /* VideoLockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoLockApp.swift; sourceTree = "<group>"; };
+		FF0000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000003 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		FF0000000000000000000004 /* DropZoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropZoneView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000005 /* PreviewPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewPlayerView.swift; sourceTree = "<group>"; };
+		FF0000000000000000000006 /* StatusBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBanner.swift; sourceTree = "<group>"; };
+		FF0000000000000000000007 /* VideoInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoInfo.swift; sourceTree = "<group>"; };
+		FF0000000000000000000008 /* VideoLockError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoLockError.swift; sourceTree = "<group>"; };
+		FF0000000000000000000009 /* VideoLockIDs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoLockIDs.swift; sourceTree = "<group>"; };
+		FF0000000000000000000010 /* TemporalGroupDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemporalGroupDetector.swift; sourceTree = "<group>"; };
+		FF0000000000000000000011 /* VideoInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoInspector.swift; sourceTree = "<group>"; };
+		FF0000000000000000000012 /* ThumbnailGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailGenerator.swift; sourceTree = "<group>"; };
+		FF0000000000000000000013 /* BackupStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupStore.swift; sourceTree = "<group>"; };
+		FF0000000000000000000014 /* WallpaperAgentReloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperAgentReloader.swift; sourceTree = "<group>"; };
+		FF0000000000000000000015 /* TemporalHEVCEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemporalHEVCEncoder.swift; sourceTree = "<group>"; };
+		FF0000000000000000000016 /* AerialCatalogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AerialCatalogService.swift; sourceTree = "<group>"; };
+		FF0000000000000000000017 /* WallpaperIndexService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperIndexService.swift; sourceTree = "<group>"; };
+		FF0000000000000000000018 /* WallpaperPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperPipeline.swift; sourceTree = "<group>"; };
+		FF0000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF0000000000000000000023 /* WallpaperTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperTarget.swift; sourceTree = "<group>"; };
+		FF0000000000000000000024 /* AtomicFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtomicFile.swift; sourceTree = "<group>"; };
+		FF0000000000000000000026 /* MovieFastStart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieFastStart.swift; sourceTree = "<group>"; };
+		FF0000000000000000000027 /* LoginRepairService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginRepairService.swift; sourceTree = "<group>"; };
+		FF0000000000000000000028 /* DesktopWallpaperPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopWallpaperPlayer.swift; sourceTree = "<group>"; };
+		FF0000000000000000000020 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FF0000000000000000000021 /* VideoLock.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VideoLock.entitlements; sourceTree = "<group>"; };
+		FF0000000000000000000022 /* Lumen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lumen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		GG0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GG0000000000000000000002 /* VideoLock */,
+				GG0000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000002 /* VideoLock */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000001 /* VideoLockApp.swift */,
+				FF0000000000000000000002 /* ContentView.swift */,
+				FF0000000000000000000003 /* AppModel.swift */,
+				GG0000000000000000000003 /* Views */,
+				GG0000000000000000000004 /* Models */,
+				GG0000000000000000000005 /* Services */,
+				FF0000000000000000000019 /* Assets.xcassets */,
+				FF0000000000000000000020 /* Info.plist */,
+				FF0000000000000000000021 /* VideoLock.entitlements */,
+			);
+			path = VideoLock;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000003 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000004 /* DropZoneView.swift */,
+				FF0000000000000000000005 /* PreviewPlayerView.swift */,
+				FF0000000000000000000006 /* StatusBanner.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000007 /* VideoInfo.swift */,
+				FF0000000000000000000008 /* VideoLockError.swift */,
+				FF0000000000000000000023 /* WallpaperTarget.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000009 /* VideoLockIDs.swift */,
+				FF0000000000000000000010 /* TemporalGroupDetector.swift */,
+				FF0000000000000000000011 /* VideoInspector.swift */,
+				FF0000000000000000000012 /* ThumbnailGenerator.swift */,
+				FF0000000000000000000013 /* BackupStore.swift */,
+				FF0000000000000000000024 /* AtomicFile.swift */,
+				FF0000000000000000000014 /* WallpaperAgentReloader.swift */,
+				FF0000000000000000000015 /* TemporalHEVCEncoder.swift */,
+				FF0000000000000000000016 /* AerialCatalogService.swift */,
+				FF0000000000000000000017 /* WallpaperIndexService.swift */,
+				FF0000000000000000000018 /* WallpaperPipeline.swift */,
+				FF0000000000000000000026 /* MovieFastStart.swift */,
+				FF0000000000000000000027 /* LoginRepairService.swift */,
+				FF0000000000000000000028 /* DesktopWallpaperPlayer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GG0000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FF0000000000000000000022 /* Lumen.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000002 /* VideoLock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC0000000000000000000002 /* Build configuration list for PBXNativeTarget "VideoLock" */;
+			buildPhases = (
+				AA0000000000000000000004 /* Sources */,
+				AA0000000000000000000003 /* Frameworks */,
+				AA0000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VideoLock;
+			productName = Lumen;
+			productReference = FF0000000000000000000022 /* Lumen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					AA0000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = CC0000000000000000000001 /* Build configuration list for PBXProject "VideoLock" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = GG0000000000000000000001;
+			productRefGroup = GG0000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000002 /* VideoLock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0000000000000000000019 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0000000000000000000001 /* VideoLockApp.swift in Sources */,
+				BB0000000000000000000002 /* ContentView.swift in Sources */,
+				BB0000000000000000000003 /* AppModel.swift in Sources */,
+				BB0000000000000000000004 /* DropZoneView.swift in Sources */,
+				BB0000000000000000000005 /* PreviewPlayerView.swift in Sources */,
+				BB0000000000000000000006 /* StatusBanner.swift in Sources */,
+				BB0000000000000000000007 /* VideoInfo.swift in Sources */,
+				BB0000000000000000000008 /* VideoLockError.swift in Sources */,
+				BB0000000000000000000009 /* VideoLockIDs.swift in Sources */,
+				BB0000000000000000000010 /* TemporalGroupDetector.swift in Sources */,
+				BB0000000000000000000011 /* VideoInspector.swift in Sources */,
+				BB0000000000000000000012 /* ThumbnailGenerator.swift in Sources */,
+				BB0000000000000000000013 /* BackupStore.swift in Sources */,
+				BB0000000000000000000014 /* WallpaperAgentReloader.swift in Sources */,
+				BB0000000000000000000015 /* TemporalHEVCEncoder.swift in Sources */,
+				BB0000000000000000000016 /* AerialCatalogService.swift in Sources */,
+				BB0000000000000000000017 /* WallpaperIndexService.swift in Sources */,
+				BB0000000000000000000018 /* WallpaperPipeline.swift in Sources */,
+				BB0000000000000000000023 /* WallpaperTarget.swift in Sources */,
+				BB0000000000000000000024 /* AtomicFile.swift in Sources */,
+				BB0000000000000000000026 /* MovieFastStart.swift in Sources */,
+				BB0000000000000000000027 /* LoginRepairService.swift in Sources */,
+				BB0000000000000000000028 /* DesktopWallpaperPlayer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DD0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DD0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DD0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = VideoLock/VideoLock.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HQAKP6R5C8;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VideoLock/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Lumen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Personal use";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aniketdutta.Lumen;
+				PRODUCT_NAME = Lumen;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DD0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = VideoLock/VideoLock.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HQAKP6R5C8;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VideoLock/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Lumen;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Personal use";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aniketdutta.Lumen;
+				PRODUCT_NAME = Lumen;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = targeted;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CC0000000000000000000001 /* Build configuration list for PBXProject "VideoLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0000000000000000000001 /* Debug */,
+				DD0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC0000000000000000000002 /* Build configuration list for PBXNativeTarget "VideoLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0000000000000000000003 /* Debug */,
+				DD0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000001 /* Project object */;
+}
